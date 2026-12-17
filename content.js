@@ -8,7 +8,7 @@ const SITE = {
 
   // OPTIONAL: use an online link instead of a file. Number = card position.
   // Example:  videoLinks: { 1: "https://youtu.be/abc123", 2: "https://youtube.com/shorts/xyz456" },
-  posterLinks: {},
+  posterLinks: { 1: "https://www.instagram.com/teslahealthcare/p/Dg2TkzgHYuU" },
   videoLinks: { 1: "https://www.youtube.com/shorts/5aUSnFlm-L0" },
   brochureLinks: {},
   brochurePDFs: {}             // Example: { 1: "brochures/brochure1.pdf" }
